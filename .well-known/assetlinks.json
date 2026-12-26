@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.originator_lab.twa",
+        "sha256_cert_fingerprints": ["54:6F:F1:72:A0:88:87:8C:D7:26:CE:E9:99:56:52:CD:0F:A0:25:0D:95:DB:2C:76:ED:93:94:98:62:E1:D7:69"]
+      }
+    }]
